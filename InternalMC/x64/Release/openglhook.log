@@ -1,0 +1,19 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1119,5): warning MSB8027: Deux ou plusieurs fichiers avec le nom imgui_impl_opengl2.cpp généreront des sorties vers le même emplacement. Cela peut entraîner une génération incorrecte. Les fichiers impliqués sont backends\imgui_impl_opengl2.cpp, imgui\backends\imgui_impl_opengl2.cpp.
+  main.cpp
+C:\Users\Ness\Desktop\Nolva_minecraft_a_tester\Internal MC custom\SDK\main.cpp(598,21): warning C4244: 'argument' : conversion de 'int' en 'float', perte possible de données
+C:\Users\Ness\Desktop\Nolva_minecraft_a_tester\Internal MC custom\SDK\main.cpp(615,21): warning C4244: 'argument' : conversion de 'int' en 'float', perte possible de données
+C:\Users\Ness\Desktop\Nolva_minecraft_a_tester\Internal MC custom\SDK\main.cpp(617,21): warning C4244: 'argument' : conversion de 'int' en 'float', perte possible de données
+C:\Users\Ness\Desktop\Nolva_minecraft_a_tester\Internal MC custom\SDK\main.cpp(619,21): warning C4244: 'argument' : conversion de 'int' en 'float', perte possible de données
+C:\Users\Ness\Desktop\Nolva_minecraft_a_tester\Internal MC custom\SDK\main.cpp(621,21): warning C4244: 'argument' : conversion de 'int' en 'float', perte possible de données
+C:\Users\Ness\Desktop\Nolva_minecraft_a_tester\Internal MC custom\SDK\main.cpp(623,21): warning C4244: 'argument' : conversion de 'int' en 'float', perte possible de données
+C:\Users\Ness\Desktop\Nolva_minecraft_a_tester\Internal MC custom\SDK\main.cpp(704,36): warning C4267: '=' : conversion de 'size_t' en 'int', perte possible de données
+InternalMC\x64\Release\imgui_impl_opengl2.obj : warning LNK4042: objet spécifié plus d'une fois ; définitions supplémentaires ignorées
+  Génération de code en cours
+  32 of 2285 functions ( 1.4%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    76 functions had inline decision re-evaluated but remain unchanged
+  Fin de la génération du code
+Detours64.lib(detours.obj) : warning LNK4099: PDB '' n'a pu être trouvé avec 'Detours64.lib(detours.obj)' ou sur '' ; l'objet sera lié sans informations de débogage
+Detours64.lib(modules.obj) : warning LNK4099: PDB '' n'a pu être trouvé avec 'Detours64.lib(modules.obj)' ou sur '' ; l'objet sera lié sans informations de débogage
+Detours64.lib(disasm.obj) : warning LNK4099: PDB '' n'a pu être trouvé avec 'Detours64.lib(disasm.obj)' ou sur '' ; l'objet sera lié sans informations de débogage
+  openglhook.vcxproj -> C:\Users\Ness\Desktop\Nolva_minecraft_a_tester\Internal MC custom\x64\Release\InternalMC.dll
